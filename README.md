@@ -42,7 +42,7 @@ A web-based Library Management System built with FastAPI and SQLite. It supports
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/your-username/library-management.git
+git clone https://github.com/A-l-hub/library_management
 cd library-management
 ```
 
