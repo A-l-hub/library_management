@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>My Transactions</h2>
+<table class="table">
+    <thead><tr><th>Book</th><th>Action</th><th>Date</th><th></th></tr></thead>
+    <tbody>
+        {% for t in transactions %}
+        <tr>
+            <td>{{ t.title }} by {{ t.author }}</td>
+            <td>{{ t.action|upper }}</td>
+            <td>{{ t.date[:19] }}</td>
+            <td>{% if t.action == 'borrow' %}<a href="/return/{{ t.id }}" class="btn btn-danger btn-sm">Return</a>{% endif %}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

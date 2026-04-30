@@ -1,0 +1,94 @@
+:root {
+    --mahogany-dark: #3D1C1C;
+    --mahogany: #5C2E2E;
+    --mahogany-light: #7B4A4A;
+    --lavender-light: #F3F0FF;
+    --lavender: #C4A5E9;
+    --lavender-dark: #9B7BCB;
+    --cream: #FFF9F0;
+}
+
+body {
+    background: linear-gradient(135deg, var(--lavender-light) 0%, #FFFFFF 100%);
+    font-family: 'Segoe UI', 'Poppins', system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+}
+
+.navbar {
+    background: linear-gradient(90deg, var(--mahogany-dark) 0%, var(--mahogany) 100%);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.navbar-brand, .nav-link {
+    color: var(--cream) !important;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+    color: var(--lavender) !important;
+    transform: translateY(-2px);
+}
+
+.card {
+    border: none;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.9);
+    -webkit-backdrop-filter: blur(2px);
+    backdrop-filter: blur(2px);
+    box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.02);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 30px -12px rgba(92,46,46,0.2);
+}
+
+.btn-primary {
+    background: var(--mahogany);
+    border: none;
+    border-radius: 40px;
+    padding: 8px 28px;
+    font-weight: 500;
+    transition: all 0.2s;
+}
+
+.btn-primary:hover {
+    background: var(--mahogany-dark);
+    transform: scale(1.02);
+    box-shadow: 0 5px 12px rgba(92,46,46,0.4);
+}
+
+.btn-secondary {
+    background: var(--lavender-dark);
+    border: none;
+    border-radius: 40px;
+}
+
+.btn-secondary:hover {
+    background: var(--lavender);
+    transform: scale(1.02);
+}
+
+.table {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.table thead {
+    background: var(--mahogany);
+    color: white;
+}
+
+.badge-borrow {
+    background-color: var(--lavender);
+    color: #2d1b36;
+}
+
+.badge-return {
+    background-color: #A7D0B0;
+    color: #1e3a2f;
+}

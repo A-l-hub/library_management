@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="mb-4 mahogany-text"><i class="fas fa-book me-2"></i>Book Catalog</h2>
+<div class="row">
+    {% for book in books %}
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title mahogany-text">{{ book.title }}</h5>
+                <h6 class="card-subtitle mb-2 text-muted">{{ book.author }}</h6>
+                <p class="card-text"><small>ISBN: {{ book.isbn }}</small></p>
+                <p>Available: <strong>{{ book.available }}</strong> / {{ book.quantity }}</p>
+                {% if book.available > 0 %}
+                    <a href="/borrow/{{ book.id }}" class="btn btn-primary w-100"><i class="fas fa-hand-holding-heart"></i> Borrow</a>
+                {% else %}
+                    <button class="btn btn-secondary w-100" disabled><i class="fas fa-times-circle"></i> Unavailable</button>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}
